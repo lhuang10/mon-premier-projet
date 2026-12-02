@@ -3,3 +3,4 @@ build
 out
 projects/*/build
 projects/*/out
+models
