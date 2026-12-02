@@ -1,0 +1,29 @@
+{
+  "name": "mon-premier-projet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D animated videos with Three.js (React Three Fiber) and Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Main3D out/video.mp4",
+    "still": "remotion still Main3D out/thumbnail.png --frame=90",
+    "audio": "node scripts/generate-audio.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/captions": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}
