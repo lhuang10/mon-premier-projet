@@ -1,0 +1,864 @@
+{
+ "title": "Et si tu ne dormais plus jamais ?",
+ "duration": 71.2,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.52,
+   "line": "Ce garçon de dix-sept ans est resté éveillé onze jours.",
+   "scene": "HOOK: Randy (blue tee) sits on bed edge at night, hollow eyes, wall calendar days flipping 1→11, counter JOUR 11, push-in",
+   "set": "chambre",
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.52,
+   "end": 3.2,
+   "line": "Onze !",
+   "scene": "giant face Randy shocked + giant '11' slams in, shake",
+   "set": "chambre",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 3.2,
+   "end": 5.65,
+   "line": "Et ce que son cerveau lui a fait voir... est terrifiant.",
+   "scene": "Randy POV: night street, a street sign under a lamp casts a human shadow, glitch, slow push",
+   "set": "rue",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s04",
+   "start": 5.65,
+   "end": 9.4,
+   "line": "Mais reste jusqu'à la fin : il existe des gens qui ne peuvent plus jamais dormir.",
+   "scene": "hospital night: a figure lies in bed, eyes wide open, heart monitor, text PLUS JAMAIS DORMIR",
+   "set": "hopital",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -8
+    },
+    {
+     "at": 1.6,
+     "name": "heartbeat",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s05",
+   "start": 9.4,
+   "end": 11.95,
+   "line": "Imagine. À partir de ce soir, tu ne dors plus.",
+   "scene": "TITLE: bedroom wide, moonlit window, YOU (red hoodie) sits up in bed, clock 23:00, title ET SI TU NE DORMAIS PLUS JAMAIS ?",
+   "set": "chambre",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 0.5,
+     "name": "clock",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "captions": true
+  },
+  {
+   "id": "s06",
+   "start": 11.95,
+   "end": 12.63,
+   "line": "Jamais.",
+   "scene": "giant face YOU, determined, 'JAMAIS' stamp",
+   "set": "chambre",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "hit",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 12.63,
+   "end": 14.47,
+   "line": "Vingt-quatre heures. Tes yeux brûlent.",
+   "scene": "bedroom at dawn, badge 24 H, YOU rubs burning eyes (facepalm), red glow on eyes",
+   "set": "chambre",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 14.47,
+   "end": 16.8,
+   "line": "Tes réflexes sont aussi lents que si tu avais trop bu.",
+   "scene": "double vision: YOU walks wobbly, ghost images, readout RÉFLEXES ≈ ALCOOL",
+   "set": "chambre",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 16.8,
+   "end": 17.95,
+   "line": "Et ce n'est que le début.",
+   "scene": "giant face YOU sleepy, half-closed eyes, push-in",
+   "set": "chambre",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 17.95,
+   "end": 18.87,
+   "line": "Quarante-huit heures.",
+   "scene": "big flip counter 24 H → 48 H over a glowing clock",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.35,
+     "name": "counter",
+     "gain": -12,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 18.87,
+   "end": 21.88,
+   "line": "Ton cerveau s'éteint tout seul, quelques secondes, les yeux grands ouverts.",
+   "scene": "YOU at desk with laptop, eyes open; frame blacks out in short bursts while eyes stay lit",
+   "set": "chambre",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "buzz",
+     "gain": -14
+    },
+    {
+     "at": 1.9,
+     "name": "buzz",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s12",
+   "start": 21.88,
+   "end": 23.2,
+   "line": "Ce sont des micro-sommeils.",
+   "scene": "blueprint brain, lobes blink OFF, label MICRO-SOMMEIL",
+   "set": "bp",
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "glitch",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 23.2,
+   "end": 24.55,
+   "line": "Et là... ça devient bizarre.",
+   "scene": "dutch-angle bedroom, shadows stretch, RGB glitch",
+   "set": "chambre",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "glitch",
+     "gain": -8
+    },
+    {
+     "at": 0.8,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s14",
+   "start": 24.55,
+   "end": 26.38,
+   "line": "Troisième jour. Tu cherches tes mots.",
+   "scene": "badge JOUR 3, YOU talks, speech bubble of scrambled letters ? ? ?",
+   "set": "chambre",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s15",
+   "start": 26.38,
+   "end": 27.62,
+   "line": "Tu t'énerves pour rien.",
+   "scene": "giant face YOU angry, red tint, shake",
+   "set": "chambre",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "start": 27.62,
+   "end": 30.35,
+   "line": "Quatrième jour : tu vois des choses qui n'existent pas.",
+   "scene": "badge JOUR 4, bedroom wall: shadow creatures with glowing eyes, YOU scared",
+   "set": "chambre",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s17",
+   "start": 30.35,
+   "end": 34.75,
+   "line": "C'est exactement ce qui est arrivé à Randy Gardner, en mille neuf cent soixante-trois.",
+   "scene": "1963 night street, Randy walks under lamps, title RANDY GARDNER · 17 ANS, badge 1963",
+   "set": "rue",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 0.7,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s18",
+   "start": 34.75,
+   "end": 36.38,
+   "line": "Il a pris un panneau pour une personne...",
+   "scene": "street sign morphs into a human silhouette, Randy recoils",
+   "set": "rue",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s19",
+   "start": 36.38,
+   "end": 38.74,
+   "line": "et s'est cru joueur de football américain.",
+   "scene": "3D: imagined stadium, floodlights, crowd, Randy in a jersey, orbit",
+   "set": "stade3d",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.4,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s20",
+   "start": 38.74,
+   "end": 40.55,
+   "line": "Il a tenu deux cent soixante-quatre heures.",
+   "scene": "data card: HEURES SANS DORMIR counts 0 → 264",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -12,
+     "dur": 1.2
+    },
+    {
+     "at": 1.5,
+     "name": "ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "start": 40.55,
+   "end": 43.37,
+   "line": "Un record si dangereux que le Guinness ne l'homologue plus.",
+   "scene": "record certificate, red stamp TROP DANGEREUX slams down",
+   "set": "void",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "start": 43.37,
+   "end": 44.0,
+   "line": "Pourquoi ?",
+   "scene": "big glowing line POURQUOI ?",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s23",
+   "start": 44.0,
+   "end": 46.53,
+   "line": "Parce que pendant ton sommeil, ton cerveau fait le ménage.",
+   "scene": "blueprint brain, cleaning flow washes waste out, label NETTOYAGE",
+   "set": "bp",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "start": 46.53,
+   "end": 48.27,
+   "line": "Sans sommeil, les déchets s'accumulent.",
+   "scene": "same brain, red waste piles up, meter DÉCHETS rises",
+   "set": "bp",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "buzz",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "start": 48.27,
+   "end": 51.03,
+   "line": "Abonne-toi maintenant, parce que la suite est encore pire.",
+   "scene": "SUBSCRIBE: red S'ABONNER pill, hand taps it, turns ABONNÉ, bell rings",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 1.0,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 2.0,
+     "name": "riser",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "start": 51.03,
+   "end": 54.22,
+   "line": "Des rats privés totalement de sommeil sont morts en quelques semaines.",
+   "scene": "blueprint lab cage: rats, calendar weeks ticking",
+   "set": "bp",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1.3,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 2.3,
+     "name": "tick",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "start": 54.22,
+   "end": 56.95,
+   "line": "Et chez l'humain ? Il existe une maladie génétique très rare :",
+   "scene": "rotating DNA helix, one rung glows red, label TRÈS RARE",
+   "set": "bp",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "start": 56.95,
+   "end": 58.48,
+   "line": "l'insomnie fatale familiale.",
+   "scene": "title-style red line INSOMNIE FATALE FAMILIALE",
+   "set": "void",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "stinger",
+     "gain": -4
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s29",
+   "start": 58.48,
+   "end": 61.76,
+   "line": "Le cerveau perd la capacité de dormir... et elle ne pardonne pas.",
+   "scene": "hospital night, patient in bed eyes open, monitor line, slow pull-out into darkness",
+   "set": "hopital",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -8
+    },
+    {
+     "at": 1.3,
+     "name": "heartbeat",
+     "gain": -9
+    },
+    {
+     "at": 2.4,
+     "name": "heartbeat",
+     "gain": -11
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s30",
+   "start": 61.76,
+   "end": 64.22,
+   "line": "Alors retiens ça : le sommeil n'est pas du temps perdu.",
+   "scene": "sunrise bedroom: YOU sleeps peacefully, warm light, Zzz",
+   "set": "chambre",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s31",
+   "start": 64.22,
+   "end": 65.67,
+   "line": "C'est ce qui te garde en vie.",
+   "scene": "close on sleeping YOU, golden heartbeat line glows: EN VIE",
+   "set": "chambre",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "start": 65.67,
+   "end": 71.2,
+   "line": "Dis-moi en commentaire combien d'heures tu as dormi cette nuit. Et abonne-toi pour le prochain Et si.",
+   "scene": "END SCREEN: question, comment bubble, S'ABONNER pill, cast lineup, NEXT: ET SI…",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.7,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 9.4,
+   "mood": "tension",
+   "intensity": 0.75
+  },
+  {
+   "start": 9.4,
+   "end": 30.35,
+   "mood": "mystery",
+   "intensity": 0.6
+  },
+  {
+   "start": 30.35,
+   "end": 48.27,
+   "mood": "tension",
+   "intensity": 0.65
+  },
+  {
+   "start": 48.27,
+   "end": 61.76,
+   "mood": "dark",
+   "intensity": 0.85
+  },
+  {
+   "start": 61.76,
+   "end": 71.2,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

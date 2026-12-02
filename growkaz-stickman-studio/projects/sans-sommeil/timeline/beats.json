@@ -1,0 +1,194 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.25,
+  "speechEnd": 3.122,
+  "text": "Ce garçon de dix-sept ans est resté éveillé onze jours. Onze !",
+  "end": 3.205
+ },
+ {
+  "i": 1,
+  "start": 3.205,
+  "speechStart": 3.355,
+  "speechEnd": 6.909,
+  "text": "Et ce que son cerveau lui a fait voir... est terrifiant. Mais reste jusqu'à la fin :",
+  "end": 6.887
+ },
+ {
+  "i": 2,
+  "start": 6.887,
+  "speechStart": 7.037,
+  "speechEnd": 10.089,
+  "text": "il existe des gens qui ne peuvent plus jamais dormir. Imagine.",
+  "end": 10.105
+ },
+ {
+  "i": 3,
+  "start": 10.105,
+  "speechStart": 10.255,
+  "speechEnd": 14.466,
+  "text": "À partir de ce soir, tu ne dors plus. Jamais. Vingt-quatre heures. Tes yeux brûlent.",
+  "end": 14.466
+ },
+ {
+  "i": 4,
+  "start": 14.466,
+  "speechStart": 14.616,
+  "speechEnd": 18.864,
+  "text": "Tes réflexes sont aussi lents que si tu avais trop bu. Et ce n'est que le début. Quarante-huit heures.",
+  "end": 18.858
+ },
+ {
+  "i": 5,
+  "start": 18.858,
+  "speechStart": 19.008,
+  "speechEnd": 25.43,
+  "text": "Ton cerveau s'éteint tout seul, quelques secondes, les yeux grands ouverts. Ce sont des micro-sommeils. Et là... ça devient bizarre. Troisième jour.",
+  "end": 25.424
+ },
+ {
+  "i": 6,
+  "start": 25.424,
+  "speechStart": 25.574,
+  "speechEnd": 28.532,
+  "text": "Tu cherches tes mots. Tu t'énerves pour rien. Quatrième jour :",
+  "end": 28.511
+ },
+ {
+  "i": 7,
+  "start": 28.511,
+  "speechStart": 28.661,
+  "speechEnd": 30.075,
+  "text": "tu vois des choses qui n'existent pas.",
+  "end": 30.34
+ },
+ {
+  "i": 8,
+  "start": 30.34,
+  "speechStart": 30.49,
+  "speechEnd": 34.709,
+  "text": "C'est exactement ce qui est arrivé à Randy Gardner, en mille neuf cent soixante-trois.",
+  "end": 34.737
+ },
+ {
+  "i": 9,
+  "start": 34.737,
+  "speechStart": 34.887,
+  "speechEnd": 36.367,
+  "text": "Il a pris un panneau pour une personne...",
+  "end": 36.368
+ },
+ {
+  "i": 10,
+  "start": 36.368,
+  "speechStart": 36.518,
+  "speechEnd": 38.621,
+  "text": "et s'est cru joueur de football américain.",
+  "end": 38.732
+ },
+ {
+  "i": 11,
+  "start": 38.732,
+  "speechStart": 38.882,
+  "speechEnd": 40.54,
+  "text": "Il a tenu deux cent soixante-quatre heures.",
+  "end": 40.534
+ },
+ {
+  "i": 12,
+  "start": 40.534,
+  "speechStart": 40.684,
+  "speechEnd": 44.021,
+  "text": "Un record si dangereux que le Guinness ne l'homologue plus. Pourquoi ?",
+  "end": 44.001
+ },
+ {
+  "i": 13,
+  "start": 44.001,
+  "speechStart": 44.151,
+  "speechEnd": 46.528,
+  "text": "Parce que pendant ton sommeil, ton cerveau fait le ménage.",
+  "end": 46.523
+ },
+ {
+  "i": 14,
+  "start": 46.523,
+  "speechStart": 46.673,
+  "speechEnd": 48.152,
+  "text": "Sans sommeil, les déchets s'accumulent.",
+  "end": 48.263
+ },
+ {
+  "i": 15,
+  "start": 48.263,
+  "speechStart": 48.413,
+  "speechEnd": 50.762,
+  "text": "Abonne-toi maintenant, parce que la suite est encore pire.",
+  "end": 51.03
+ },
+ {
+  "i": 16,
+  "start": 51.03,
+  "speechStart": 51.18,
+  "speechEnd": 54.979,
+  "text": "Des rats privés totalement de sommeil sont morts en quelques semaines. Et chez l'humain ?",
+  "end": 54.956
+ },
+ {
+  "i": 17,
+  "start": 54.956,
+  "speechStart": 55.106,
+  "speechEnd": 56.956,
+  "text": "Il existe une maladie génétique très rare :",
+  "end": 56.935
+ },
+ {
+  "i": 18,
+  "start": 56.935,
+  "speechStart": 57.085,
+  "speechEnd": 58.364,
+  "text": "l'insomnie fatale familiale.",
+  "end": 58.474
+ },
+ {
+  "i": 19,
+  "start": 58.474,
+  "speechStart": 58.624,
+  "speechEnd": 62.736,
+  "text": "Le cerveau perd la capacité de dormir... et elle ne pardonne pas. Alors retiens ça :",
+  "end": 62.715
+ },
+ {
+  "i": 20,
+  "start": 62.715,
+  "speechStart": 62.865,
+  "speechEnd": 64.222,
+  "text": "le sommeil n'est pas du temps perdu.",
+  "end": 64.212
+ },
+ {
+  "i": 21,
+  "start": 64.212,
+  "speechStart": 64.362,
+  "speechEnd": 65.575,
+  "text": "C'est ce qui te garde en vie.",
+  "end": 65.661
+ },
+ {
+  "i": 22,
+  "start": 65.661,
+  "speechStart": 65.811,
+  "speechEnd": 68.192,
+  "text": "Dis-moi en commentaire combien d'heures tu as dormi cette nuit.",
+  "end": 68.18
+ },
+ {
+  "i": 23,
+  "start": 68.18,
+  "speechStart": 68.33,
+  "speechEnd": 69.63,
+  "text": "Et abonne-toi pour le prochain Et si.",
+  "end": 71.13
+ }
+]

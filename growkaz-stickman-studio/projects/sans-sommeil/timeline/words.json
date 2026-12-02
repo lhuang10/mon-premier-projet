@@ -1,0 +1,1300 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Ce",
+   "start": 0.25,
+   "end": 0.378
+  },
+  {
+   "word": "garçon",
+   "start": 0.389,
+   "end": 0.645
+  },
+  {
+   "word": "de",
+   "start": 0.667,
+   "end": 0.795
+  },
+  {
+   "word": "dix-sept",
+   "start": 0.806,
+   "end": 1.126
+  },
+  {
+   "word": "ans",
+   "start": 1.153,
+   "end": 1.313
+  },
+  {
+   "word": "est",
+   "start": 1.327,
+   "end": 1.487
+  },
+  {
+   "word": "resté",
+   "start": 1.501,
+   "end": 1.724
+  },
+  {
+   "word": "éveillé",
+   "start": 1.744,
+   "end": 2.032
+  },
+  {
+   "word": "onze",
+   "start": 2.057,
+   "end": 2.248
+  },
+  {
+   "word": "jours.",
+   "start": 2.265,
+   "end": 2.521
+  },
+  {
+   "word": "Onze",
+   "start": 2.663,
+   "end": 2.952
+  },
+  {
+   "word": "!",
+   "start": 2.978,
+   "end": 3.122
+  },
+  {
+   "word": "Et",
+   "start": 3.355,
+   "end": 3.475
+  },
+  {
+   "word": "ce",
+   "start": 3.485,
+   "end": 3.605
+  },
+  {
+   "word": "que",
+   "start": 3.616,
+   "end": 3.766
+  },
+  {
+   "word": "son",
+   "start": 3.779,
+   "end": 3.929
+  },
+  {
+   "word": "cerveau",
+   "start": 3.942,
+   "end": 4.212
+  },
+  {
+   "word": "lui",
+   "start": 4.235,
+   "end": 4.385
+  },
+  {
+   "word": "a",
+   "start": 4.398,
+   "end": 4.488
+  },
+  {
+   "word": "fait",
+   "start": 4.496,
+   "end": 4.676
+  },
+  {
+   "word": "voir...",
+   "start": 4.692,
+   "end": 4.962
+  },
+  {
+   "word": "est",
+   "start": 4.985,
+   "end": 5.135
+  },
+  {
+   "word": "terrifiant.",
+   "start": 5.148,
+   "end": 5.538
+  },
+  {
+   "word": "Mais",
+   "start": 5.792,
+   "end": 5.975
+  },
+  {
+   "word": "reste",
+   "start": 5.991,
+   "end": 6.204
+  },
+  {
+   "word": "jusqu'à",
+   "start": 6.222,
+   "end": 6.496
+  },
+  {
+   "word": "la",
+   "start": 6.52,
+   "end": 6.642
+  },
+  {
+   "word": "fin",
+   "start": 6.652,
+   "end": 6.804
+  },
+  {
+   "word": ":",
+   "start": 6.818,
+   "end": 6.909
+  },
+  {
+   "word": "il",
+   "start": 7.037,
+   "end": 7.159
+  },
+  {
+   "word": "existe",
+   "start": 7.169,
+   "end": 7.413
+  },
+  {
+   "word": "des",
+   "start": 7.434,
+   "end": 7.586
+  },
+  {
+   "word": "gens",
+   "start": 7.599,
+   "end": 7.782
+  },
+  {
+   "word": "qui",
+   "start": 7.798,
+   "end": 7.95
+  },
+  {
+   "word": "ne",
+   "start": 7.963,
+   "end": 8.085
+  },
+  {
+   "word": "peuvent",
+   "start": 8.095,
+   "end": 8.369
+  },
+  {
+   "word": "plus",
+   "start": 8.393,
+   "end": 8.576
+  },
+  {
+   "word": "jamais",
+   "start": 8.592,
+   "end": 8.835
+  },
+  {
+   "word": "dormir.",
+   "start": 8.856,
+   "end": 9.13
+  },
+  {
+   "word": "Imagine.",
+   "start": 9.554,
+   "end": 10.089
+  },
+  {
+   "word": "À",
+   "start": 10.255,
+   "end": 10.356
+  },
+  {
+   "word": "partir",
+   "start": 10.365,
+   "end": 10.634
+  },
+  {
+   "word": "de",
+   "start": 10.658,
+   "end": 10.793
+  },
+  {
+   "word": "ce",
+   "start": 10.804,
+   "end": 10.939
+  },
+  {
+   "word": "soir,",
+   "start": 10.951,
+   "end": 11.187
+  },
+  {
+   "word": "tu",
+   "start": 11.207,
+   "end": 11.342
+  },
+  {
+   "word": "ne",
+   "start": 11.354,
+   "end": 11.488
+  },
+  {
+   "word": "dors",
+   "start": 11.5,
+   "end": 11.702
+  },
+  {
+   "word": "plus.",
+   "start": 11.72,
+   "end": 11.955
+  },
+  {
+   "word": "Jamais.",
+   "start": 12.096,
+   "end": 12.52
+  },
+  {
+   "word": "Vingt-quatre",
+   "start": 12.777,
+   "end": 13.236
+  },
+  {
+   "word": "heures.",
+   "start": 13.276,
+   "end": 13.571
+  },
+  {
+   "word": "Tes",
+   "start": 13.717,
+   "end": 13.888
+  },
+  {
+   "word": "yeux",
+   "start": 13.902,
+   "end": 14.107
+  },
+  {
+   "word": "brûlent.",
+   "start": 14.125,
+   "end": 14.466
+  },
+  {
+   "word": "Tes",
+   "start": 14.616,
+   "end": 14.763
+  },
+  {
+   "word": "réflexes",
+   "start": 14.775,
+   "end": 15.069
+  },
+  {
+   "word": "sont",
+   "start": 15.094,
+   "end": 15.27
+  },
+  {
+   "word": "aussi",
+   "start": 15.285,
+   "end": 15.491
+  },
+  {
+   "word": "lents",
+   "start": 15.509,
+   "end": 15.714
+  },
+  {
+   "word": "que",
+   "start": 15.732,
+   "end": 15.878
+  },
+  {
+   "word": "si",
+   "start": 15.891,
+   "end": 16.008
+  },
+  {
+   "word": "tu",
+   "start": 16.019,
+   "end": 16.136
+  },
+  {
+   "word": "avais",
+   "start": 16.146,
+   "end": 16.351
+  },
+  {
+   "word": "trop",
+   "start": 16.369,
+   "end": 16.545
+  },
+  {
+   "word": "bu.",
+   "start": 16.561,
+   "end": 16.707
+  },
+  {
+   "word": "Et",
+   "start": 16.94,
+   "end": 17.048
+  },
+  {
+   "word": "ce",
+   "start": 17.057,
+   "end": 17.165
+  },
+  {
+   "word": "n'est",
+   "start": 17.174,
+   "end": 17.362
+  },
+  {
+   "word": "que",
+   "start": 17.379,
+   "end": 17.513
+  },
+  {
+   "word": "le",
+   "start": 17.525,
+   "end": 17.633
+  },
+  {
+   "word": "début.",
+   "start": 17.642,
+   "end": 17.857
+  },
+  {
+   "word": "Quarante-huit",
+   "start": 18.096,
+   "end": 18.551
+  },
+  {
+   "word": "heures.",
+   "start": 18.591,
+   "end": 18.864
+  },
+  {
+   "word": "Ton",
+   "start": 19.008,
+   "end": 19.161
+  },
+  {
+   "word": "cerveau",
+   "start": 19.174,
+   "end": 19.45
+  },
+  {
+   "word": "s'éteint",
+   "start": 19.474,
+   "end": 19.779
+  },
+  {
+   "word": "tout",
+   "start": 19.806,
+   "end": 19.99
+  },
+  {
+   "word": "seul,",
+   "start": 20.006,
+   "end": 20.22
+  },
+  {
+   "word": "quelques",
+   "start": 20.238,
+   "end": 20.544
+  },
+  {
+   "word": "secondes,",
+   "start": 20.571,
+   "end": 20.907
+  },
+  {
+   "word": "les",
+   "start": 20.937,
+   "end": 21.09
+  },
+  {
+   "word": "yeux",
+   "start": 21.103,
+   "end": 21.286
+  },
+  {
+   "word": "grands",
+   "start": 21.302,
+   "end": 21.547
+  },
+  {
+   "word": "ouverts.",
+   "start": 21.568,
+   "end": 21.874
+  },
+  {
+   "word": "Ce",
+   "start": 22.021,
+   "end": 22.147
+  },
+  {
+   "word": "sont",
+   "start": 22.158,
+   "end": 22.346
+  },
+  {
+   "word": "des",
+   "start": 22.363,
+   "end": 22.52
+  },
+  {
+   "word": "micro-sommeils.",
+   "start": 22.534,
+   "end": 23.069
+  },
+  {
+   "word": "Et",
+   "start": 23.335,
+   "end": 23.458
+  },
+  {
+   "word": "là...",
+   "start": 23.469,
+   "end": 23.685
+  },
+  {
+   "word": "ça",
+   "start": 23.704,
+   "end": 23.828
+  },
+  {
+   "word": "devient",
+   "start": 23.838,
+   "end": 24.116
+  },
+  {
+   "word": "bizarre.",
+   "start": 24.14,
+   "end": 24.449
+  },
+  {
+   "word": "Troisième",
+   "start": 24.696,
+   "end": 25.122
+  },
+  {
+   "word": "jour.",
+   "start": 25.159,
+   "end": 25.43
+  },
+  {
+   "word": "Tu",
+   "start": 25.574,
+   "end": 25.69
+  },
+  {
+   "word": "cherches",
+   "start": 25.7,
+   "end": 25.991
+  },
+  {
+   "word": "tes",
+   "start": 26.017,
+   "end": 26.162
+  },
+  {
+   "word": "mots.",
+   "start": 26.175,
+   "end": 26.378
+  },
+  {
+   "word": "Tu",
+   "start": 26.516,
+   "end": 26.651
+  },
+  {
+   "word": "t'énerves",
+   "start": 26.663,
+   "end": 27.033
+  },
+  {
+   "word": "pour",
+   "start": 27.066,
+   "end": 27.268
+  },
+  {
+   "word": "rien.",
+   "start": 27.286,
+   "end": 27.521
+  },
+  {
+   "word": "Quatrième",
+   "start": 27.762,
+   "end": 28.156
+  },
+  {
+   "word": "jour",
+   "start": 28.19,
+   "end": 28.405
+  },
+  {
+   "word": ":",
+   "start": 28.424,
+   "end": 28.532
+  },
+  {
+   "word": "tu",
+   "start": 28.661,
+   "end": 28.775
+  },
+  {
+   "word": "vois",
+   "start": 28.785,
+   "end": 28.957
+  },
+  {
+   "word": "des",
+   "start": 28.972,
+   "end": 29.115
+  },
+  {
+   "word": "choses",
+   "start": 29.127,
+   "end": 29.356
+  },
+  {
+   "word": "qui",
+   "start": 29.375,
+   "end": 29.518
+  },
+  {
+   "word": "n'existent",
+   "start": 29.531,
+   "end": 29.874
+  },
+  {
+   "word": "pas.",
+   "start": 29.904,
+   "end": 30.075
+  },
+  {
+   "word": "C'est",
+   "start": 30.49,
+   "end": 30.763
+  },
+  {
+   "word": "exactement",
+   "start": 30.786,
+   "end": 31.254
+  },
+  {
+   "word": "ce",
+   "start": 31.295,
+   "end": 31.45
+  },
+  {
+   "word": "qui",
+   "start": 31.464,
+   "end": 31.659
+  },
+  {
+   "word": "est",
+   "start": 31.676,
+   "end": 31.87
+  },
+  {
+   "word": "arrivé",
+   "start": 31.887,
+   "end": 32.199
+  },
+  {
+   "word": "à",
+   "start": 32.226,
+   "end": 32.343
+  },
+  {
+   "word": "Randy",
+   "start": 32.353,
+   "end": 32.626
+  },
+  {
+   "word": "Gardner,",
+   "start": 32.65,
+   "end": 33.039
+  },
+  {
+   "word": "en",
+   "start": 33.073,
+   "end": 33.229
+  },
+  {
+   "word": "mille",
+   "start": 33.243,
+   "end": 33.515
+  },
+  {
+   "word": "neuf",
+   "start": 33.539,
+   "end": 33.773
+  },
+  {
+   "word": "cent",
+   "start": 33.793,
+   "end": 34.027
+  },
+  {
+   "word": "soixante-trois.",
+   "start": 34.047,
+   "end": 34.709
+  },
+  {
+   "word": "Il",
+   "start": 34.887,
+   "end": 34.998
+  },
+  {
+   "word": "a",
+   "start": 35.008,
+   "end": 35.091
+  },
+  {
+   "word": "pris",
+   "start": 35.099,
+   "end": 35.265
+  },
+  {
+   "word": "un",
+   "start": 35.28,
+   "end": 35.391
+  },
+  {
+   "word": "panneau",
+   "start": 35.401,
+   "end": 35.651
+  },
+  {
+   "word": "pour",
+   "start": 35.673,
+   "end": 35.84
+  },
+  {
+   "word": "une",
+   "start": 35.854,
+   "end": 35.993
+  },
+  {
+   "word": "personne...",
+   "start": 36.005,
+   "end": 36.367
+  },
+  {
+   "word": "et",
+   "start": 36.518,
+   "end": 36.676
+  },
+  {
+   "word": "s'est",
+   "start": 36.69,
+   "end": 36.966
+  },
+  {
+   "word": "cru",
+   "start": 36.99,
+   "end": 37.187
+  },
+  {
+   "word": "joueur",
+   "start": 37.204,
+   "end": 37.52
+  },
+  {
+   "word": "de",
+   "start": 37.547,
+   "end": 37.705
+  },
+  {
+   "word": "football",
+   "start": 37.719,
+   "end": 38.113
+  },
+  {
+   "word": "américain.",
+   "start": 38.147,
+   "end": 38.621
+  },
+  {
+   "word": "Il",
+   "start": 38.882,
+   "end": 39.003
+  },
+  {
+   "word": "a",
+   "start": 39.014,
+   "end": 39.105
+  },
+  {
+   "word": "tenu",
+   "start": 39.113,
+   "end": 39.295
+  },
+  {
+   "word": "deux",
+   "start": 39.311,
+   "end": 39.493
+  },
+  {
+   "word": "cent",
+   "start": 39.509,
+   "end": 39.691
+  },
+  {
+   "word": "soixante-quatre",
+   "start": 39.707,
+   "end": 40.222
+  },
+  {
+   "word": "heures.",
+   "start": 40.267,
+   "end": 40.54
+  },
+  {
+   "word": "Un",
+   "start": 40.684,
+   "end": 40.821
+  },
+  {
+   "word": "record",
+   "start": 40.833,
+   "end": 41.106
+  },
+  {
+   "word": "si",
+   "start": 41.13,
+   "end": 41.267
+  },
+  {
+   "word": "dangereux",
+   "start": 41.279,
+   "end": 41.655
+  },
+  {
+   "word": "que",
+   "start": 41.688,
+   "end": 41.859
+  },
+  {
+   "word": "le",
+   "start": 41.873,
+   "end": 42.01
+  },
+  {
+   "word": "Guinness",
+   "start": 42.022,
+   "end": 42.364
+  },
+  {
+   "word": "ne",
+   "start": 42.394,
+   "end": 42.531
+  },
+  {
+   "word": "l'homologue",
+   "start": 42.543,
+   "end": 42.987
+  },
+  {
+   "word": "plus.",
+   "start": 43.026,
+   "end": 43.265
+  },
+  {
+   "word": "Pourquoi",
+   "start": 43.506,
+   "end": 43.878
+  },
+  {
+   "word": "?",
+   "start": 43.91,
+   "end": 44.021
+  },
+  {
+   "word": "Parce",
+   "start": 44.151,
+   "end": 44.375
+  },
+  {
+   "word": "que",
+   "start": 44.395,
+   "end": 44.555
+  },
+  {
+   "word": "pendant",
+   "start": 44.569,
+   "end": 44.857
+  },
+  {
+   "word": "ton",
+   "start": 44.882,
+   "end": 45.042
+  },
+  {
+   "word": "sommeil,",
+   "start": 45.056,
+   "end": 45.376
+  },
+  {
+   "word": "ton",
+   "start": 45.404,
+   "end": 45.564
+  },
+  {
+   "word": "cerveau",
+   "start": 45.578,
+   "end": 45.867
+  },
+  {
+   "word": "fait",
+   "start": 45.892,
+   "end": 46.084
+  },
+  {
+   "word": "le",
+   "start": 46.1,
+   "end": 46.229
+  },
+  {
+   "word": "ménage.",
+   "start": 46.24,
+   "end": 46.528
+  },
+  {
+   "word": "Sans",
+   "start": 46.673,
+   "end": 46.859
+  },
+  {
+   "word": "sommeil,",
+   "start": 46.876,
+   "end": 47.186
+  },
+  {
+   "word": "les",
+   "start": 47.213,
+   "end": 47.369
+  },
+  {
+   "word": "déchets",
+   "start": 47.382,
+   "end": 47.662
+  },
+  {
+   "word": "s'accumulent.",
+   "start": 47.686,
+   "end": 48.152
+  },
+  {
+   "word": "Abonne-toi",
+   "start": 48.413,
+   "end": 48.795
+  },
+  {
+   "word": "maintenant,",
+   "start": 48.829,
+   "end": 49.243
+  },
+  {
+   "word": "parce",
+   "start": 49.399,
+   "end": 49.606
+  },
+  {
+   "word": "que",
+   "start": 49.624,
+   "end": 49.772
+  },
+  {
+   "word": "la",
+   "start": 49.784,
+   "end": 49.903
+  },
+  {
+   "word": "suite",
+   "start": 49.913,
+   "end": 50.12
+  },
+  {
+   "word": "est",
+   "start": 50.138,
+   "end": 50.285
+  },
+  {
+   "word": "encore",
+   "start": 50.298,
+   "end": 50.535
+  },
+  {
+   "word": "pire.",
+   "start": 50.555,
+   "end": 50.762
+  },
+  {
+   "word": "Des",
+   "start": 51.18,
+   "end": 51.346
+  },
+  {
+   "word": "rats",
+   "start": 51.36,
+   "end": 51.56
+  },
+  {
+   "word": "privés",
+   "start": 51.577,
+   "end": 51.843
+  },
+  {
+   "word": "totalement",
+   "start": 51.866,
+   "end": 52.264
+  },
+  {
+   "word": "de",
+   "start": 52.299,
+   "end": 52.432
+  },
+  {
+   "word": "sommeil",
+   "start": 52.443,
+   "end": 52.742
+  },
+  {
+   "word": "sont",
+   "start": 52.768,
+   "end": 52.968
+  },
+  {
+   "word": "morts",
+   "start": 52.985,
+   "end": 53.217
+  },
+  {
+   "word": "en",
+   "start": 53.238,
+   "end": 53.37
+  },
+  {
+   "word": "quelques",
+   "start": 53.382,
+   "end": 53.714
+  },
+  {
+   "word": "semaines.",
+   "start": 53.743,
+   "end": 54.108
+  },
+  {
+   "word": "Et",
+   "start": 54.36,
+   "end": 54.46
+  },
+  {
+   "word": "chez",
+   "start": 54.469,
+   "end": 54.619
+  },
+  {
+   "word": "l'humain",
+   "start": 54.632,
+   "end": 54.883
+  },
+  {
+   "word": "?",
+   "start": 54.904,
+   "end": 54.979
+  },
+  {
+   "word": "Il",
+   "start": 55.106,
+   "end": 55.238
+  },
+  {
+   "word": "existe",
+   "start": 55.249,
+   "end": 55.512
+  },
+  {
+   "word": "une",
+   "start": 55.535,
+   "end": 55.699
+  },
+  {
+   "word": "maladie",
+   "start": 55.714,
+   "end": 56.01
+  },
+  {
+   "word": "génétique",
+   "start": 56.036,
+   "end": 56.397
+  },
+  {
+   "word": "très",
+   "start": 56.429,
+   "end": 56.626
+  },
+  {
+   "word": "rare",
+   "start": 56.643,
+   "end": 56.841
+  },
+  {
+   "word": ":",
+   "start": 56.858,
+   "end": 56.956
+  },
+  {
+   "word": "l'insomnie",
+   "start": 57.085,
+   "end": 57.54
+  },
+  {
+   "word": "fatale",
+   "start": 57.58,
+   "end": 57.883
+  },
+  {
+   "word": "familiale.",
+   "start": 57.909,
+   "end": 58.364
+  },
+  {
+   "word": "Le",
+   "start": 58.624,
+   "end": 58.767
+  },
+  {
+   "word": "cerveau",
+   "start": 58.78,
+   "end": 59.102
+  },
+  {
+   "word": "perd",
+   "start": 59.13,
+   "end": 59.344
+  },
+  {
+   "word": "la",
+   "start": 59.363,
+   "end": 59.506
+  },
+  {
+   "word": "capacité",
+   "start": 59.519,
+   "end": 59.876
+  },
+  {
+   "word": "de",
+   "start": 59.908,
+   "end": 60.051
+  },
+  {
+   "word": "dormir...",
+   "start": 60.063,
+   "end": 60.457
+  },
+  {
+   "word": "et",
+   "start": 60.611,
+   "end": 60.72
+  },
+  {
+   "word": "elle",
+   "start": 60.73,
+   "end": 60.893
+  },
+  {
+   "word": "ne",
+   "start": 60.908,
+   "end": 61.017
+  },
+  {
+   "word": "pardonne",
+   "start": 61.026,
+   "end": 61.299
+  },
+  {
+   "word": "pas.",
+   "start": 61.323,
+   "end": 61.487
+  },
+  {
+   "word": "Alors",
+   "start": 61.901,
+   "end": 62.137
+  },
+  {
+   "word": "retiens",
+   "start": 62.158,
+   "end": 62.462
+  },
+  {
+   "word": "ça",
+   "start": 62.488,
+   "end": 62.623
+  },
+  {
+   "word": ":",
+   "start": 62.635,
+   "end": 62.736
+  },
+  {
+   "word": "le",
+   "start": 62.865,
+   "end": 62.98
+  },
+  {
+   "word": "sommeil",
+   "start": 62.99,
+   "end": 63.249
+  },
+  {
+   "word": "n'est",
+   "start": 63.272,
+   "end": 63.473
+  },
+  {
+   "word": "pas",
+   "start": 63.491,
+   "end": 63.635
+  },
+  {
+   "word": "du",
+   "start": 63.647,
+   "end": 63.763
+  },
+  {
+   "word": "temps",
+   "start": 63.773,
+   "end": 63.974
+  },
+  {
+   "word": "perdu.",
+   "start": 63.992,
+   "end": 64.222
+  },
+  {
+   "word": "C'est",
+   "start": 64.362,
+   "end": 64.576
+  },
+  {
+   "word": "ce",
+   "start": 64.595,
+   "end": 64.717
+  },
+  {
+   "word": "qui",
+   "start": 64.727,
+   "end": 64.88
+  },
+  {
+   "word": "te",
+   "start": 64.893,
+   "end": 65.016
+  },
+  {
+   "word": "garde",
+   "start": 65.026,
+   "end": 65.24
+  },
+  {
+   "word": "en",
+   "start": 65.259,
+   "end": 65.381
+  },
+  {
+   "word": "vie.",
+   "start": 65.392,
+   "end": 65.575
+  },
+  {
+   "word": "Dis-moi",
+   "start": 65.811,
+   "end": 66.079
+  },
+  {
+   "word": "en",
+   "start": 66.103,
+   "end": 66.222
+  },
+  {
+   "word": "commentaire",
+   "start": 66.232,
+   "end": 66.62
+  },
+  {
+   "word": "combien",
+   "start": 66.654,
+   "end": 66.922
+  },
+  {
+   "word": "d'heures",
+   "start": 66.946,
+   "end": 67.244
+  },
+  {
+   "word": "tu",
+   "start": 67.27,
+   "end": 67.389
+  },
+  {
+   "word": "as",
+   "start": 67.4,
+   "end": 67.519
+  },
+  {
+   "word": "dormi",
+   "start": 67.529,
+   "end": 67.738
+  },
+  {
+   "word": "cette",
+   "start": 67.756,
+   "end": 67.965
+  },
+  {
+   "word": "nuit.",
+   "start": 67.983,
+   "end": 68.192
+  },
+  {
+   "word": "Et",
+   "start": 68.33,
+   "end": 68.437
+  },
+  {
+   "word": "abonne-toi",
+   "start": 68.447,
+   "end": 68.768
+  },
+  {
+   "word": "pour",
+   "start": 68.796,
+   "end": 68.957
+  },
+  {
+   "word": "le",
+   "start": 68.971,
+   "end": 69.079
+  },
+  {
+   "word": "prochain",
+   "start": 69.088,
+   "end": 69.356
+  },
+  {
+   "word": "Et",
+   "start": 69.38,
+   "end": 69.487
+  },
+  {
+   "word": "si.",
+   "start": 69.496,
+   "end": 69.63
+  }
+ ]
+}

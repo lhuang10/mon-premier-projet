@@ -4,3 +4,4 @@ out
 projects/*/build
 projects/*/out
 models
+__pycache__
